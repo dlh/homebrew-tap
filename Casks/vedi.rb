@@ -2,26 +2,26 @@
 cask "vedi" do
   artifact "themes", target: "#{HOMEBREW_PREFIX}/share/vedi/themes"
 
-  version "2.14.1"
+  version "2.14.2"
 
   on_macos do
     depends_on arch: :arm64
-    sha256 "290eedc687f4ce7e75e6746783ef29d1c517e0f9976fff4e1ef43f40aaa117d3"
+    sha256 "2400e1cbfea35d6cb17099adef9913255c6907e324d4bbd2e073ba2c44d76eb7"
     url "https://github.com/dlh/vedi/releases/download/v#{version}/vedi_#{version}_darwin_arm64.tar.gz"
   end
   on_linux do
     on_arm do
-      sha256 "c67e3c84b5d3c6d25cabc2b00acfb0483ec42a1537609748af8e21f6441f7f0d"
+      sha256 "fbf8ddd7b0b35dfb849486dbcf13fde28cc9dbf0243941e913080ec5687730bb"
       url "https://github.com/dlh/vedi/releases/download/v#{version}/vedi_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "25aae6f5992ef649f92638b3d113a0ec23b1bd132617d21818d1939d7313dcbd"
+      sha256 "5b3d6ceb1ed2cfa780320842114a65449b095931f34df3b94b8fd495614c55a8"
       url "https://github.com/dlh/vedi/releases/download/v#{version}/vedi_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "vedi"
-  desc "Pager for colored text; select with the keyboard and copy"
+  desc "Fast pager for reading, selecting and copying text with the keyboard or mouse"
   homepage "https://github.com/dlh/vedi"
 
   livecheck do
