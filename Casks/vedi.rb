@@ -2,20 +2,20 @@
 cask "vedi" do
   artifact "themes", target: "#{HOMEBREW_PREFIX}/share/vedi/themes"
 
-  version "2.15.0"
+  version "2.16.0"
 
   on_macos do
     depends_on arch: :arm64
-    sha256 "f0d77a19075e2f4519b26bf3304b3a9f4020301878c5573b7ab965f08da69ed2"
+    sha256 "c55e35b74b0df644924cd228e79ebd7c0c62f2f10c759e0e9ab318c35f91bf0b"
     url "https://github.com/dlh/vedi/releases/download/v#{version}/vedi_#{version}_darwin_arm64.tar.gz"
   end
   on_linux do
     on_arm do
-      sha256 "9ab4f7c5e8f58bd3c353bd0e51a8b7fc122815a0dbe3c92a645401a507c97922"
+      sha256 "21702b5b9a0a3be64a33831500e8a1d4baf4e05696d2732f62a1214766e980a0"
       url "https://github.com/dlh/vedi/releases/download/v#{version}/vedi_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c80b2ecdaa61ca52b90eee1ebbeb3c7241ec8876350bc293e279f50930b9b400"
+      sha256 "898cb448ac3ff998bc6059615175b80fb2b0f47c5c022cc9d16f22656b63a108"
       url "https://github.com/dlh/vedi/releases/download/v#{version}/vedi_#{version}_linux_amd64.tar.gz"
     end
   end
